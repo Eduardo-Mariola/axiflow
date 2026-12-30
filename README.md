@@ -55,5 +55,5 @@ python scripts/compare_fda.py                  # needs numpy and matplotlib
 
 ## License
 
-Not licensed for reuse yet. All rights reserved while ownership is being settled with the university.
+All rights reserved. No open-source license is granted.
 Data in `data/` keep their own terms, see [data/README.md](data/README.md).
